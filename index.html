@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="icon" href="assets/ghost.svg"><title>CLUTCH • Beat the Ghost</title>
+<style>
+@font-face{font-family:Head;src:url(assets/head.ttf)}
+@font-face{font-family:Bar;src:url(assets/barlow.ttf)}
+*{box-sizing:border-box}body{margin:0;background:#060b17;color:white;display:grid;place-items:center;height:100dvh;overflow:hidden;user-select:none;-webkit-user-select:none}
+main{position:relative;width:min(100vw,177.7778dvh);aspect-ratio:16/9;container-type:inline-size}
+canvas{width:100%;height:100%;display:block;touch-action:none;outline:none}
+input{position:absolute;background:transparent;border:none;outline:none;color:white;font:2.05cqw Head,sans-serif;letter-spacing:.05em;left:6.7%;top:61.9%;width:14%;height:5.5%;text-transform:uppercase;display:none}
+input::placeholder{color:#cbd8e5;opacity:1}input:focus{color:#69ffe9}input::selection{background:#266778}
+#loading{position:absolute;inset:48% 0;text-align:center;letter-spacing:6px;color:#65ffea;font:italic bold 19px sans-serif}
+@media(orientation:portrait) and (max-width:850px){body:after{position:absolute;top:78%;content:'Rotate your device for a larger arena';font:16px Bar,sans-serif;color:#bed4e8}}
+</style>
+<main><canvas width="1440" height="810" tabindex="0" aria-label="Clutch. Enter to play. Click cyan, hold to track, avoid red. Escape to pause."></canvas>
+<input id="name" maxlength="10" placeholder="PLAYER" aria-label="Player name" spellcheck="false" autocomplete="off"><div id="loading">CLUTCH</div></main>
+<script src="engine.js"></script><script src="sound.js"></script><script src="game.js"></script></html>
